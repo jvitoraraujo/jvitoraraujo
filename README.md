@@ -103,8 +103,8 @@ More projects and write-ups at the [portfolio](https://jvitoraraujo.github.io/ch
 
 <div align="center">
 
-<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=jvitoraraujo&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&text_color=E0E6ED&icon_color=8B5CF6&ring_color=8B5CF6&bg_color=00000000&count_private=true" />
-<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvitoraraujo&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=E0E6ED&bg_color=00000000&langs_count=8" />
+<img height="165" alt="GitHub Stats" src="./profile-summary-card-output/dark/3-stats.svg" />
+<img height="165" alt="Top Languages" src="./profile-summary-card-output/dark/2-most-commit-language.svg" />
 
 </div>
 
