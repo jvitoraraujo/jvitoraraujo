@@ -103,8 +103,8 @@ More projects and write-ups at the [portfolio](https://jvitoraraujo.github.io/ch
 
 <div align="center">
 
-<img height="165" alt="GitHub Stats" src="./profile-summary-card-output/dark/3-stats.svg" />
-<img height="165" alt="Top Languages" src="./profile-summary-card-output/dark/2-most-commit-language.svg" />
+<img height="165" alt="GitHub Stats" src="./profile-summary-card-output/dracula/3-stats.svg" />
+<img height="165" alt="Top Languages" src="./profile-summary-card-output/dracula/2-most-commit-language.svg" />
 
 </div>
 
